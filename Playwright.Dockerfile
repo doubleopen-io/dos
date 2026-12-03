@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: MIT
 
-FROM node:24.23.0
+FROM node:26.14.0
 
 # Install dependencies for API and Clearance UI
 WORKDIR /workspace
