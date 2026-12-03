@@ -13,7 +13,7 @@
         "s3-helpers": "*"
     },
     "devDependencies": {
-        "@types/node": "24.19.3",
+        "@types/node": "24.19.4",
         "dotenv-cli": "11.1.0",
         "tsconfig": "*",
         "tsup": "9.0.0",
