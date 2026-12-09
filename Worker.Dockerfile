@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 
 # Base image
-FROM node:24.23.0
+FROM node:26.15.0
 
 # ScanCode
 
