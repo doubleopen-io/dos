@@ -2,7 +2,7 @@
 # 
 # SPDX-License-Identifier: MIT
 
-FROM node:24.23.0 AS base
+FROM node:26.15.0 AS base
 
 FROM base AS builder
 WORKDIR /app
