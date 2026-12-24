@@ -63,7 +63,7 @@
         "dotenv-cli": "11.1.0",
         "prettier": "3.10.3",
         "prettier-plugin-tailwindcss": "0.8.1",
-        "rimraf": "6.1.4",
+        "rimraf": "6.1.5",
         "tsx": "4.23.15",
         "turbo": "2.11.14"
     },
